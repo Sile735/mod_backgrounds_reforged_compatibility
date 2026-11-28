@@ -15,6 +15,10 @@ Every background added by More Backgrounds and Events gets a Reforged-style perk
 
 **Covered backgrounds (36):** Arbalester, Atilliator, Barkeep, Berserker, Blacksmith, Bodyguard, Bounty Hunter, Carpenter, Cartographer, Champion, Cobbler, Con Artist, Cook, Dissenter, Drifter, Druid, Falconer, Fletcher, Folk Hero, Gardener, Hangman, Herbalist, Lancer, Leper, Locksmith, Master Archer, Myrmidon, Outlander, Painter, Paladin Commander, Pirate, Roofer, Skirmisher, Surgeon, Torturer, Town Watchman
 
+**Map seed fix:** with More Backgrounds and Events, the same campaign seed now produces the same world map as
+without it. XBE rolled a random number during map generation (for the Folk Hero recruit chance in southern city
+states); this patch moves that roll to when the city's recruits are generated, with the same 35% chance.
+
 Full details per background: [spreadsheet](https://docs.google.com/spreadsheets/d/1lBG9PbSkDyVcI7pf9oyUDSJL6zbJjQQLcuhb3NCFpfA/edit?gid=457849423#gid=457849423)
 
 ---
@@ -33,6 +37,11 @@ Download the zip from the latest [release](../../releases) and put it (unextract
 ---
 
 ## Changelog
+
+**0.7.4**
+- Fixed: with More Backgrounds and Events, the same campaign seed no longer produced the same world map. XBE rolled
+  a random number while each southern city state was created during map generation; the city states' extra recruits
+  are now added without randomness, and the 35% Folk Hero chance is rolled when the city's recruits are first generated
 
 **0.7.3**
 - Fixed perk group IDs that do not exist in Reforged, so these weights now apply: Barkeep (Swift Strikes), Fletcher (Leadership), Herbalist (Gifted)
