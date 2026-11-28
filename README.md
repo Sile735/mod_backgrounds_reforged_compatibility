@@ -38,6 +38,11 @@ Download the zip from the latest [release](../../releases) and put it (unextract
 
 ## Changelog
 
+**0.7.5**
+- Map seed fix made independent of load timing: XBE's city state list is emptied in place, and if XBE's random
+  roll is already installed it is answered without using the random generator (logs "intercepted XBE's city state
+  roll" when that happens)
+
 **0.7.4**
 - Fixed: with More Backgrounds and Events, the same campaign seed no longer produced the same world map. XBE rolled
   a random number while each southern city state was created during map generation; the city states' extra recruits
